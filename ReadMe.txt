@@ -48,3 +48,11 @@ history = [
 
 predicted_reply = generate_reply(model, tokenizer, from_user_b, history)
 print("Predicted Reply from User A:", predicted_reply)
+
+
+5. MODEL ACCESS LINKS (Google Drive)
+--------------------------------------------------------------------------------
+The final model and best checkpoint state dictionary are available via the following public links:
+
+- Complete Model : https://drive.google.com/file/d/19qkJktl_OAl0KcRFg6FtCS1goVMmU2kq/view?usp=sharing
+- Complete Code  : https://drive.google.com/drive/folders/1OhfrcxWR-jEpnTUzDcUllSLchZv2XAi_?usp=sharing
